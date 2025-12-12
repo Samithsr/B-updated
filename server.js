@@ -36,7 +36,7 @@ app.use(express.json());
 app.use(fileupload());
 app.use(express.urlencoded({ extended: false }));
 app.use(cors({ 
-  origin: "http://3.107.196.29:3000", 
+  origin: "http://65.0.147.141:3000", 
   methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
   exposedHeaders: ['Content-Length', 'Content-Disposition'],
   maxAge: 86400

@@ -132,7 +132,7 @@ class MQTTHandler {
 
   initializeClient() {
     const options = {
-      host: "3.107.196.29",
+      host: "65.0.147.141",
       port: 1883,
       protocol: "mqtt",
       keepalive: 30,
